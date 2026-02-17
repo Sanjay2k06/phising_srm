@@ -1,0 +1,156 @@
+{
+  "identity": {
+    "name": "Sentinel - The Wallet Firewall",
+    "archetype": "The Performance Pro (Cybersecurity Variant)",
+    "emotional_tone": "Authoritative, Urgent, Protective, High-Tech",
+    "visual_style": "Dark Mode Only, High Contrast, Data-Dense, Neon Accents"
+  },
+  "typography": {
+    "fonts": {
+      "heading": "Chivo, sans-serif",
+      "body": "Inter, sans-serif",
+      "code": "JetBrains Mono, monospace"
+    },
+    "scale": {
+      "h1": "text-4xl md:text-5xl font-bold tracking-tight",
+      "h2": "text-3xl font-semibold tracking-tight",
+      "h3": "text-2xl font-semibold tracking-tight",
+      "body": "text-sm md:text-base leading-relaxed",
+      "code": "text-xs md:text-sm font-mono"
+    },
+    "weights": {
+      "light": 300,
+      "regular": 400,
+      "medium": 500,
+      "bold": 700,
+      "black": 900
+    }
+  },
+  "colors": {
+    "background": {
+      "default": "#09090b",
+      "paper": "#18181b",
+      "subtle": "#27272a"
+    },
+    "text": {
+      "primary": "#fafafa",
+      "secondary": "#a1a1aa",
+      "muted": "#71717a",
+      "inverse": "#09090b"
+    },
+    "brand": {
+      "primary": "#3b82f6",
+      "secondary": "#06b6d4",
+      "accent": "#8b5cf6"
+    },
+    "status": {
+      "success": "#10b981",
+      "warning": "#f59e0b",
+      "error": "#ef4444",
+      "info": "#3b82f6"
+    },
+    "border": {
+      "default": "#27272a",
+      "active": "#3f3f46"
+    }
+  },
+  "layout": {
+    "grid_system": "Bento Grid - High Density Mode",
+    "container": "max-w-7xl mx-auto px-4 sm:px-6 lg:px-8",
+    "spacing": {
+      "section": "py-12 md:py-16",
+      "component": "p-4 md:p-6",
+      "gap": "gap-4 md:gap-6"
+    },
+    "radius": {
+      "default": "rounded-sm",
+      "card": "rounded-md",
+      "button": "rounded-sm"
+    }
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-blue-600 hover:bg-blue-700 text-white shadow-lg shadow-blue-500/20 transition-all active:scale-95",
+      "secondary": "bg-zinc-800 hover:bg-zinc-700 text-white border border-zinc-700 transition-all active:scale-95",
+      "destructive": "bg-red-600 hover:bg-red-700 text-white shadow-lg shadow-red-500/20 transition-all active:scale-95",
+      "ghost": "hover:bg-zinc-800 text-zinc-400 hover:text-white transition-colors"
+    },
+    "cards": {
+      "default": "bg-zinc-900/50 border border-zinc-800 backdrop-blur-sm hover:border-zinc-700 transition-colors",
+      "interactive": "bg-zinc-900/50 border border-zinc-800 hover:border-blue-500/50 hover:shadow-lg hover:shadow-blue-500/10 transition-all cursor-pointer"
+    },
+    "inputs": {
+      "default": "bg-zinc-950 border border-zinc-800 focus:border-blue-500 focus:ring-1 focus:ring-blue-500 text-white placeholder-zinc-500 transition-colors"
+    }
+  },
+  "visual_enhancers": {
+    "effects": {
+      "glassmorphism": "backdrop-blur-md bg-zinc-950/70 border-b border-white/5",
+      "glow": "shadow-[0_0_15px_rgba(59,130,246,0.5)]",
+      "danger_glow": "shadow-[0_0_15px_rgba(239,68,68,0.5)]",
+      "scanline": "bg-[linear-gradient(rgba(18,16,16,0)_50%,rgba(0,0,0,0.25)_50%),linear-gradient(90deg,rgba(255,0,0,0.06),rgba(0,255,0,0.02),rgba(0,0,255,0.06))] bg-[length:100%_2px,3px_100%] pointer-events-none"
+    },
+    "shadows": {
+      "sm": "shadow-sm",
+      "md": "shadow-md",
+      "lg": "shadow-lg shadow-black/50"
+    }
+  },
+  "media": {
+    "images": {
+      "hero_bg": {
+        "url": "https://images.unsplash.com/photo-1602731465531-14015e83a6de?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxOTF8MHwxfHNlYXJjaHw0fHxjeWJlcnNlY3VyaXR5JTIwbmV0d29yayUyMGFic3RyYWN0JTIwZGFyayUyMGJhY2tncm91bmR8ZW58MHx8fHwxNzcxMzE3MDkwfDA&ixlib=rb-4.1.0&q=85",
+        "alt": "Cybersecurity Network Abstract"
+      },
+      "threat_map_placeholder": {
+        "url": "https://images.unsplash.com/photo-1684610529682-553625a1ffed?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2OTF8MHwxfHNlYXJjaHwyfHxibG9ja2NoYWluJTIwdHJhbnNhY3Rpb24lMjBub2RlJTIwdmlzdWFsaXphdGlvbiUyMGRhcmt8ZW58MHx8fHwxNzcxMzE3MDkxfDA&ixlib=rb-4.1.0&q=85",
+        "alt": "Global Threat Sphere"
+      },
+      "hacker_avatar": {
+        "url": "https://images.unsplash.com/photo-1741715588278-0927d007951e?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA0MTJ8MHwxfHNlYXJjaHwyfHxoYWNrZXIlMjBzaWxob3VldHRlJTIwYW5vbnltb3VzJTIwdXNlciUyMHByb2ZpbGUlMjBkYXJrfGVufDB8fHx8MTc3MTMxNzEwN3ww&ixlib=rb-4.1.0&q=85",
+        "alt": "Anonymous Hacker Silhouette"
+      },
+      "secure_shield": {
+        "url": "https://images.unsplash.com/photo-1753694023937-a72291f90bcb?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxOTF8MHwxfHNlYXJjaHwyfHxjeWJlcnNlY3VyaXR5JTIwbmV0d29yayUyMGFic3RyYWN0JTIwZGFyayUyMGJhY2tncm91bmR8ZW58MHx8fHwxNzcxMzE3MDkwfDA&ixlib=rb-4.1.0&q=85",
+        "alt": "Secure Shield Abstract"
+      }
+    },
+    "icons": {
+      "library": "lucide-react",
+      "style": "stroke-width: 1.5px; size: 16px (small) / 20px (default) / 24px (large)"
+    }
+  },
+  "libraries": {
+    "charts": "recharts",
+    "maps": "react-globe-gl",
+    "network": "react-force-graph-3d",
+    "animations": "framer-motion",
+    "icons": "lucide-react",
+    "toast": "sonner",
+    "date": "date-fns"
+  },
+  "accessibility": {
+    "contrast_check": "Ensure text color is #fafafa or #a1a1aa on dark backgrounds.",
+    "focus_states": "All interactive elements must have a visible focus ring (blue-500).",
+    "aria_labels": "Required for all icon-only buttons."
+  },
+  "instructions_to_main_agent": [
+    "INSTALL: npm install framer-motion recharts lucide-react react-globe-gl react-force-graph-3d sonner date-fns",
+    "THEME: Force Dark Mode. Do not implement a light mode toggle. The brand is strictly cybersecurity dark.",
+    "LAYOUT: Use the Bento Grid 'High Density' mode for the dashboard. Maximize screen real estate.",
+    "COMPONENTS: Use Shadcn components but customize them to match the 'Sentinel' identity (sharp corners, thin borders).",
+    "VISUALS: Implement the 'Transaction Analysis Modal' as a high-priority interrupt. It must look like a system alert.",
+    "DATA: Use 'JetBrains Mono' for all wallet addresses, transaction hashes, and risk scores.",
+    "NAV: Sidebar navigation with outlined icons. Active state should be filled or have a glowing border.",
+    "HEADER: Sticky header with 'Glassmorphism' effect."
+  ],
+  "UNIVERSAL_GUIDELINES_FOR_MAIN_AGENT": [
+    "Don't make generic centered layouts.",
+    "Create depth through layered design elements with z-index hierarchy.",
+    "Use glass-morphism effects with backdrop filters.",
+    "Every interaction needs micro-animations.",
+    "Use 2-3x more spacing than feels comfortable in content sections, but keep dashboard widgets dense.",
+    "Subtle grain textures and noise overlays are encouraged for the background.",
+    "All interactive elements MUST include data-testid attributes."
+  ]
+}
